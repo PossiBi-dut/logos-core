@@ -1,0 +1,23 @@
+# Generated Python and editor files
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.DS_Store
+.idea/
+.vscode/
+
+# Never store runtime or account data in the repository.
+.env
+.env.*
+*.key
+*.pem
+*.db
+*.db-*
+*.sqlite*
+state/
+backups/
+private/
+*.log
+*.zip
+*.tar*
